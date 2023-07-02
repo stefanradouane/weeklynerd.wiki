@@ -1,4 +1,4 @@
-# 👩‍🎓 Gast college Deanne Bosschert
+# 👩‍🎓 Gast college Deanna Bosschert
 
 Hier zijn de aantekeningen die ik heb gemaakt bij het gastcollege van Deanna Bosschert.
 
