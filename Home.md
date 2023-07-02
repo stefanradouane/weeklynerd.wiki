@@ -2,7 +2,7 @@
 
 Deze wiki bevat de aantekeningen van de gastcolleges en tot slot de artikelen die ik heb geschreven.
 
-## Aantekeningen gastcolleges
+## 🗣️ Aantekeningen gastcolleges
 
 ### [⛺ Susan Lau](https://github.com/stefanradouane/weeklynerd/wiki/Susan-Lau)
 
@@ -23,3 +23,7 @@ Deze wiki bevat de aantekeningen van de gastcolleges en tot slot de artikelen di
 ### [<img src="https://digicult.it/wp-content/uploads/2022/06/UFO-cover.png" height="18"> NXT Museum](https://github.com/stefanradouane/weeklynerd/wiki/NXT-Museum)
 
 ### [<img src="https://cdn-icons-png.flaticon.com/512/8036/8036322.png" height="18" alt="vr headset"> Brian Buwuah](https://github.com/stefanradouane/weeklynerd/wiki/Brian-Buwuah)
+
+## 📝 Artikelen
+
+- [placeholder](https://github.com/stefanradouane/weeklynerd/wiki/placeholder)

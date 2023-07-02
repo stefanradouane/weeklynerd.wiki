@@ -2,5 +2,4 @@
 
 Hier zijn de aantekeningen die ik heb gemaakt bij het gastcollege van Brian Buwuah.
 
-<!-- Change me -->
-<img src="docs/placeholder.png">
+<img src="docs/brian.png">
