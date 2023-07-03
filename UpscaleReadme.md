@@ -38,7 +38,7 @@ Gitmoji's are used as following `:sparkles:`. This will result in a sparkle emoj
 
 ### Custom emoji's in your readme
 
-Github offers next to the 'normal' emoji sets also custom emoji's there are not many of these, but there is a list describing all of these. You can find the list [here](https://gist.github.com/rxaviers/7360908). You can use these emoji's in your readme file as following `:octocat:` of `:trollface:`. This will result in a octocat emoji :octocat: or the trollface :trollface: emoji.
+Github offers next to the 'normal' emoji sets also custom emoji's there are not many of these, but there is a list describing all of these. You can find the list [here](https://gist.github.com/rxaviers/7360908). You can use these emoji's in your readme file as following `:octocat:` or `:trollface:`. This will result in a octocat emoji :octocat: or the trollface :trollface: emoji.
 
 ## Personal GitHub readme
 
