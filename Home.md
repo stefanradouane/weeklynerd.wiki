@@ -31,3 +31,5 @@ Deze wiki bevat de aantekeningen van de gastcolleges en tot slot de artikelen di
 - ### [:pencil2: Upscale Readme](https://github.com/stefanradouane/weeklynerd/wiki/UpscaleReadme)
 
 - ### [:racing_car: Perceived Performance](https://github.com/stefanradouane/weeklynerd/wiki/PerceivedPerformance)
+
+- ### [🌐 Responsive Webdesign](https://github.com/stefanradouane/weeklynerd/wiki/ResponsiveWebDesign)

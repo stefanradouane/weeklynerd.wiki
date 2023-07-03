@@ -31,3 +31,5 @@
 - ### [:pencil2: Upscale Readme](https://github.com/stefanradouane/weeklynerd/wiki/UpscaleReadme)
 
 - ### [🏎️ Perceived Performance](https://github.com/stefanradouane/weeklynerd/wiki/PerceivedPerformance)
+
+- ### [🌐 Responsive Webdesign](https://github.com/stefanradouane/weeklynerd/wiki/ResponsiveWebDesign)
