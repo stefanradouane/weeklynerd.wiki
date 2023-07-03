@@ -18,7 +18,7 @@ Deze wiki bevat de aantekeningen van de gastcolleges en tot slot de artikelen di
 
 - ### [<img height="18" src="https://static.thenounproject.com/png/1241844-200.png" alt="layer icon"> Hidde de Vries](https://github.com/stefanradouane/weeklynerd/wiki/Hidde-de-Vries)
 
-- ### [🧙‍♂️ Level30Wizards](https://github.com/stefanradouane/weeklynerd/wiki/Level30Wizards)
+- ### [:mage: Level30Wizards](https://github.com/stefanradouane/weeklynerd/wiki/Level30Wizards)
 
 - ### [<img src="https://digicult.it/wp-content/uploads/2022/06/UFO-cover.png" height="18"> NXT Museum](https://github.com/stefanradouane/weeklynerd/wiki/NXT-Museum)
 
