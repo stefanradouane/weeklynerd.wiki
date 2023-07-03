@@ -26,4 +26,4 @@ Deze wiki bevat de aantekeningen van de gastcolleges en tot slot de artikelen di
 
 ## 📝 Artikelen
 
-- [placeholder](https://github.com/stefanradouane/weeklynerd/wiki/placeholder)
+### - [:pencil2: Upscale Readme](https://github.com/stefanradouane/weeklynerd/wiki/UpscaleReadme)
