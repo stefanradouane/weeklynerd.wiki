@@ -24,6 +24,8 @@ Deze wiki bevat de aantekeningen van de gastcolleges en tot slot de artikelen di
 
 - ### [<img src="https://cdn-icons-png.flaticon.com/512/8036/8036322.png" height="18" alt="vr headset"> Brian Buwuah](https://github.com/stefanradouane/weeklynerd/wiki/Brian-Buwuah)
 
+- ### [<img height="18" src="https://media.licdn.com/dms/image/C4D0BAQGBXfc_GI8eeg/company-logo_200_200/0/1622449831414?e=2147483647&v=beta&t=j2IHFXmbg-4makdCBTrInbBwIml2zIUQo1Lkw4zfY6M" alt="Triple favicon"> Gast college van Chanel](https://github.com/stefanradouane/weeklynerd/wiki/Chanel)
+
 ## 📝 Artikelen
 
 - ### [:pencil2: Upscale Readme](https://github.com/stefanradouane/weeklynerd/wiki/UpscaleReadme)
