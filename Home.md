@@ -27,3 +27,5 @@ Deze wiki bevat de aantekeningen van de gastcolleges en tot slot de artikelen di
 ## 📝 Artikelen
 
 ### - [:pencil2: Upscale Readme](https://github.com/stefanradouane/weeklynerd/wiki/UpscaleReadme)
+
+### - [:pencil2: Perceived Performance: Improving User Experience, the Importance of How Websites Feel Fast](https://github.com/stefanradouane/weeklynerd/wiki/PerceivedPerformance)

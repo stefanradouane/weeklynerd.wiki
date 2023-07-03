@@ -1,4 +1,4 @@
-# 🏎️ Improving User Experience: The Importance of How Websites Feel Fast
+# 🏎️ Perceived Performance: Improving User Experience, the Importance of How Websites Feel Fast
 
 When it comes to web design and development, having a fast and efficient website is crucial for engaging users. However, it's not just about the actual loading speed; the perceived performance of a website plays a significant role in shaping users' experience. In this article, we will explore the concept of perceived performance on the web and discuss strategies for enhancing it to deliver a seamless and satisfying user experience.
 
@@ -25,9 +25,9 @@ Perceived performance refers to how quickly a website feels to users, regardless
 
 While actual performance metrics are important, perceived performance has a significant impact on users' perception of a website's speed and overall experience. By implementing techniques such as skeleton screens, progress indicators, optimized perception, smooth transitions, and instant feedback, web developers can create websites that feel fast and responsive. Prioritizing the user's perception of performance enhances user satisfaction and engagement, leading to a more successful web presence.
 
-> Remember, it's not just about speed—it's about how fast it feels!
+**Remember, it's not just about speed—it's about how fast it feels!**
 
-Note: The above article provides a general overview of perceived performance on the web. Depending on your specific requirements or target audience, you may want to delve deeper into certain aspects or provide practical implementation examples.
+> Note: The above article provides a general overview of perceived performance on the web. Depending on your specific requirements or target audience, you may want to delve deeper into certain aspects or provide practical implementation examples.
 
 ## 📚 Resources
 
