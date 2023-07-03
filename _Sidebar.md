@@ -2,7 +2,7 @@
 
 - ### [:brain: Overzicht](https://github.com/stefanradouane/weeklynerd/wiki/Home)
 
-## Aantekeningen gastcolleges
+## 🗣️ Aantekeningen gastcolleges
 
 - ### [⛺ Susan Lau](https://github.com/stefanradouane/weeklynerd/wiki/Susan-Lau)
 
