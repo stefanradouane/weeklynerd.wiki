@@ -28,4 +28,4 @@
 
 - ### [:pencil2: Upscale Readme](https://github.com/stefanradouane/weeklynerd/wiki/UpscaleReadme)
 
-- ### [🏎️ Perceived Performance: Improving User Experience, the Importance of How Websites Feel Fast](https://github.com/stefanradouane/weeklynerd/wiki/PerceivedPerformance)
+- ### [🏎️ Perceived Performance](https://github.com/stefanradouane/weeklynerd/wiki/PerceivedPerformance)
