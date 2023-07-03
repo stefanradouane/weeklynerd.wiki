@@ -32,4 +32,4 @@ Deze wiki bevat de aantekeningen van de gastcolleges en tot slot de artikelen di
 
 - ### [:racing_car: Perceived Performance](https://github.com/stefanradouane/weeklynerd/wiki/PerceivedPerformance)
 
-- ### [🌐 Responsive Webdesign](https://github.com/stefanradouane/weeklynerd/wiki/ResponsiveWebDesign)
+- ### [🌐 Responsive Web Design](https://github.com/stefanradouane/weeklynerd/wiki/ResponsiveWebDesign)

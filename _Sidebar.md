@@ -32,4 +32,4 @@
 
 - ### [🏎️ Perceived Performance](https://github.com/stefanradouane/weeklynerd/wiki/PerceivedPerformance)
 
-- ### [🌐 Responsive Webdesign](https://github.com/stefanradouane/weeklynerd/wiki/ResponsiveWebDesign)
+- ### [🌐 Responsive Web Design](https://github.com/stefanradouane/weeklynerd/wiki/ResponsiveWebDesign)
