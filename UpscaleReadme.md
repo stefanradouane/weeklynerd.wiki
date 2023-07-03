@@ -84,11 +84,6 @@ I tried it out myself and this is the result:
 
 I hope you have something about this information and upgrade your README.md file.
 
-https://github.com/anuraghazra/github-readme-stats
-
-Example:
-https://github-readme-stats.vercel.app/api?username=stefanradouane
-
 ## Sources
 
 ### - [Meraid](https://mermaid.js.org/)
